@@ -1,0 +1,132 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║           A O F R   T E C H   —   C Y B E R S E C U R I T Y        ║
+║         Atitude  ·  Orientação  ·  Força  ·  Resultado               ║
+║          Autor: Alfredo Ociola Francisco Romano                       ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+  ARSENAL COMPLETO DE SCRIPTS PYTHON — GUIA MESTRE
+  Versão 1.0.0 | Uso exclusivo em ambientes autorizados
+
+══════════════════════════════════════════════════════════════════════
+
+  CATEGORIA 1 — RECONHECIMENTO & OSINT
+  Ficheiro: AOFR_RECON_OSINT.py
+  ─────────────────────────────────────────────────────────────────
+  Ferramenta 1 │ DNS Lookup completo (A, AAAA, MX, NS, TXT, CNAME, SOA)
+  Ferramenta 2 │ WHOIS de domínio (raw socket, porta 43)
+  Ferramenta 3 │ Enumeração de Subdomínios (brute-force DNS, 60+ entradas)
+  Ferramenta 4 │ Fingerprint HTTP (headers de tecnologia e segurança)
+  Ferramenta 5 │ Análise de Certificado SSL/TLS (validade, SANs, emissor)
+  Uso          │ python3 AOFR_RECON_OSINT.py
+  Dependências │ Biblioteca padrão Python 3.8+ (zero instalação)
+
+══════════════════════════════════════════════════════════════════════
+
+  CATEGORIA 2 — VARREDURA & ENUMERAÇÃO
+  Ficheiro: AOFR_SCAN_ENUMERACAO.py
+  ─────────────────────────────────────────────────────────────────
+  Ferramenta 1 │ Port Scan TCP com banner grabbing (top 1000+ portas)
+  Ferramenta 2 │ Host Discovery em sub-rede CIDR (sem ICMP, via TCP)
+  Ferramenta 3 │ Enumeração de Directórios Web (80+ caminhos críticos)
+  Ferramenta 4 │ Banner Grabbing multi-protocolo (FTP, SSH, SMTP, HTTP...)
+  Uso          │ python3 AOFR_SCAN_ENUMERACAO.py
+  Dependências │ Biblioteca padrão Python 3.8+
+
+══════════════════════════════════════════════════════════════════════
+
+  CATEGORIA 3 — ANÁLISE DE VULNERABILIDADES
+  Ficheiro: AOFR_VULN_ANALISE.py
+  ─────────────────────────────────────────────────────────────────
+  Ferramenta 1 │ Auditoria de Headers de Segurança HTTP (7 headers)
+  Ferramenta 2 │ Detecção de Injecção SQL (14 payloads, detecção por erro)
+  Ferramenta 3 │ Detecção de XSS Reflectido (10 payloads, reflexão na resposta)
+  Ferramenta 4 │ Verificação de Credenciais Padrão (FTP, dicionário 13 pares)
+  Ferramenta 5 │ Auditoria SSL/TLS avançada (cifras, protocolos, expiração)
+  Uso          │ python3 AOFR_VULN_ANALISE.py
+  Dependências │ Biblioteca padrão Python 3.8+
+
+══════════════════════════════════════════════════════════════════════
+
+  CATEGORIA 4 — REDES & TRÁFEGO
+  Ficheiro: AOFR_REDES_TRAFEGO.py
+  ─────────────────────────────────────────────────────────────────
+  Ferramenta 1 │ Traceroute Python (via sistema, com suporte Win/Linux)
+  Ferramenta 2 │ Sniffer de Pacotes raw (TCP/UDP/ICMP com parsing manual)
+  Ferramenta 3 │ Análise DNS multi-servidor (detecção de hijacking/poisoning)
+  Ferramenta 4 │ Mapeamento de Topologia de Rede (hosts + portas + hostnames)
+  Ferramenta 5 │ Monitor de Disponibilidade / Latência (uptime + alertas)
+  Uso          │ python3 AOFR_REDES_TRAFEGO.py
+  Nota         │ Sniffer requer root/Administrador
+
+══════════════════════════════════════════════════════════════════════
+
+  CATEGORIA 5 — FORENSE & RESPOSTA A INCIDENTES (DFIR)
+  Ficheiro: AOFR_FORENSE_DFIR.py
+  ─────────────────────────────────────────────────────────────────
+  Ferramenta 1 │ Inventário Forense (MD5+SHA1+SHA256+SHA512 + timestamps)
+  Ferramenta 2 │ Análise de Logs com detecção de IoCs (14 padrões)
+  Ferramenta 3 │ Triagem do Sistema — Live Response (processos, conexões,
+               │ utilizadores, ficheiros recentes, serviços, logins)
+  Ferramenta 4 │ Análise de Ficheiro Suspeito (magic bytes, entropia,
+               │ strings maliciosas, extensões perigosas)
+  Ferramenta 5 │ Gerador de Relatório de Incidente (formato DFIR profissional)
+  Uso          │ python3 AOFR_FORENSE_DFIR.py
+  Dependências │ Biblioteca padrão Python 3.8+
+
+══════════════════════════════════════════════════════════════════════
+
+  CATEGORIA 6 — SOC & MONITORAMENTO CONTÍNUO
+  Ficheiro: AOFR_SOC_MONITOR.py
+  ─────────────────────────────────────────────────────────────────
+  Ferramenta 1 │ Monitor de Log em Tempo Real (15 regras SOC baseadas
+               │ em padrões regex, alertas por severidade)
+  Ferramenta 2 │ IDS — Detecção de Brute Force (análise de auth.log,
+               │ top IPs, limiar configurável)
+  Ferramenta 3 │ FIM — Monitor de Integridade de Ficheiros (baseline
+               │ SHA256, detecção de criados/modificados/eliminados)
+  Ferramenta 4 │ Correlação de Eventos SIEM Lite (multi-log, cadeia
+               │ scan→brute→login→escalação→exfil→persistência)
+  Ferramenta 5 │ Dashboard SOC em terminal (hosts, alertas, métricas)
+  Uso          │ python3 AOFR_SOC_MONITOR.py
+  Dependências │ Biblioteca padrão Python 3.8+
+
+══════════════════════════════════════════════════════════════════════
+
+  EXECUÇÃO RÁPIDA
+  ─────────────────────────────────────────────────────────────────
+  # Tornar executáveis (Linux/macOS)
+  chmod +x AOFR_*.py
+
+  # Executar qualquer módulo
+  python3 AOFR_RECON_OSINT.py
+  python3 AOFR_SCAN_ENUMERACAO.py
+  python3 AOFR_VULN_ANALISE.py
+  python3 AOFR_REDES_TRAFEGO.py
+  python3 AOFR_FORENSE_DFIR.py
+  python3 AOFR_SOC_MONITOR.py
+
+  # Módulos que requerem root (Linux)
+  sudo python3 AOFR_REDES_TRAFEGO.py   # Sniffer de pacotes
+  sudo python3 AOFR_SOC_MONITOR.py     # Alguns monitores de sistema
+
+══════════════════════════════════════════════════════════════════════
+
+  AVISO LEGAL — AOFR TECH
+  ─────────────────────────────────────────────────────────────────
+  Todos os scripts são de uso EXCLUSIVO em:
+  • Testes de penetração com autorização ESCRITA do proprietário
+  • Auditoria de sistemas e infraestrutura própria
+  • Ambientes de laboratório e formação controlada
+  • Resposta a incidentes em sistemas sob gestão própria
+
+  O uso não autorizado contra sistemas de terceiros constitui crime
+  informático nos termos da legislação aplicável em Angola e
+  internacionalmente (Budapest Convention on Cybercrime).
+
+  A AOFR TECH e o autor Alfredo Ociola Francisco Romano declaram
+  zero responsabilidade por uso indevido destes scripts.
+
+══════════════════════════════════════════════════════════════════════
+  AOFR TECH — Atitude Orientação Força Resultado
+  Alfredo Ociola Francisco Romano © 2025
+══════════════════════════════════════════════════════════════════════
